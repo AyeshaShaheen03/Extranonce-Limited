@@ -1,6 +1,12 @@
 @media screen and (min-width: 768px) {
+
+  [dir="rtl"] .img-container {
+    margin-left: 0px;
+    margin-right: 80px;
+}
+
   [dir="rtl"] .carousel-text-container {
-    margin-left: 80px;
+    margin-left: 110px;
     margin-right: 0;   
   }
 }

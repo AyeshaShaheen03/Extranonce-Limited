@@ -38,7 +38,7 @@ export default function Home() {
       <ScrollUp />
       <Hero />
       <Features />
-      <Carousel />
+      {/* <Carousel /> */}
       {/* <Brands /> */}
       <AboutSectionTwo />
       <Video />

@@ -18,25 +18,24 @@ const Carousel = () => {
 
   return (
 <>
-      <div className="container ">
-
+      {/* <div className="container ">
         <SectionTitle
           title={t("title")}
           paragraph={t("desc")}
           center
           mb="80px"
         />
-      </div>
+      </div> */}
 
       <div 
         id="carouselExampleCaptions"
-        className="relative"
+        className="relative mt-0"
         data-twe-carousel-init
-        data-twe-ride="carousel">
+        data-twe-ride="carousel ">
 
         {/* Carousel indicators */}
         <div
-          className="absolute bottom-0 left-0 right-0 z-[2] mx-[15%] mb-4 flex list-none justify-center p-0"
+          className="absolute bottom-0 left-0 right-0 z-[2] mx-[15%] mb-16 md:mb-10 flex list-none justify-center p-0 mt-0"
           data-twe-carousel-indicators
         >
           <button
@@ -66,7 +65,7 @@ const Carousel = () => {
 
         {/* Carousel items */}
         <div
-          className="relative w-full  overflow-hidden after:clear-both after:block after:content-['']" style={{ height: '500px' }}
+          className="relative w-full mt-12  overflow-hidden after:clear-both after:block after:content-['']" style={{ height: '500px' }}
         >
           {/* First item */}
           <div
@@ -76,17 +75,17 @@ const Carousel = () => {
             style={{ backfaceVisibility: "hidden", height: '100%' }}
           >
             <div className="flex flex-col md:flex-row w-full h-full items-center">
-              <div className="w-full md:w-1/2 p-5 md:p-6 md:ml-8 flex justify-center">
+              <div className="w-full md:w-1/2 p-5 md:p-6 md:ml-8 img-container flex justify-center  ">
                 <img
-                  src="images/carousel/pie_chart.svg"
+                  src="images/carousel/data_analytics.svg"
                   className="h-auto object-cover w-[60%] md:w-[75%]"
                   alt="..."
                 />
               </div>
-              <div className="flex">
+              <div className="flex   md:w-1/2">
                 <div className="w-full mb-20 md:mb-0 carousel-text-container
-              md:mr-28 px-6 md:px-0 flex justify-center items-center text-center text-black">
-                  <p className="text-base font-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed ">
+              md:mr-20 lg:mr-32 px-10 md:px-0 flex justify-center items-center text-center text-black">
+                  <p className="text-xl font-bold  text-[#475765] leading-relexed md:text-3xl">
 
                     {t("slide1_text")}
                   </p>
@@ -103,17 +102,17 @@ const Carousel = () => {
             style={{ backfaceVisibility: "hidden",height: '100%'  }}
           >
             <div className="flex flex-col md:flex-row w-full h-full items-center">
-              <div className="w-full md:w-1/2 p-5 md:p-6 md:ml-8 flex justify-center">
+              <div className="w-full md:w-1/2 p-5 md:p-6 md:ml-8 flex img-container justify-center">
                 <img
-                  src="images/carousel/data_analytics.svg"
+                  src="images/carousel/pie_chart.svg"
                   className="h-auto w-[60%] md:w-[75%]"
                   alt="..."
                 />
               </div>
-              <div className="flex">
+              <div className="flex md:w-1/2">
                 <div className="w-full mb-20 md:mb-0 carousel-text-container
-              md:mr-28 px-6 md:px-0 flex justify-center items-center text-center text-black">
-                  <p className="text-base font-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed ">
+              md:mr-20 lg:mr-28 px-10 md:px-0  flex justify-center items-center text-center text-black">
+                  <p className="text-xl font-bold  text-[#475765] leading-relexed md:text-3xl ">
                     {t("slide2_text")}</p>
                 </div>
                 {/* <div className="w-1/6">Margin effect</div> */}
@@ -128,17 +127,17 @@ const Carousel = () => {
             style={{ backfaceVisibility: "hidden",height: '100%'  }}
           >
             <div className="flex flex-col md:flex-row w-full h-full items-center">
-              <div className="w-full md:w-1/2 p-5 md:p-2  md:ml-8 mt-0 mb-6 flex justify-center">
+              <div className="w-full md:w-1/2 p-5 md:p-2  md:ml-8 img-container flex justify-center">
                 <img
                   src="images/carousel/report_presentation.svg"
                   className="h-auto w-[60%] md:w-[75%]"
                   alt="..."
                 />
               </div>
-              <div className="flex">
+              <div className="flex  md:w-1/2">
                 <div className="w-full mb-20 md:mb-0 carousel-text-container
-              md:mr-32 px-6 md:px-0 flex justify-center items-center text-center text-black">
-                  <p className="text-base font-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed ">
+              md:mr-20 lg:mr-32 px-10 md:px-0 flex justify-center items-center text-center text-black">
+                  <p className="text-xl font-bold  text-[#475765] leading-relexed md:text-3xl ">
                     {t("slide3_text")}</p>
                 </div>
                 {/* <div className="w-1/6">Margin effect</div> */}

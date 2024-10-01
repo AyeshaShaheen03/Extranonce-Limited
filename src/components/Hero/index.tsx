@@ -2,6 +2,8 @@ import Link from "next/link";
 import Script from "next/script";
 import { FaWhatsapp } from "react-icons/fa";
 import { useTranslations } from "next-intl";
+import Carousel from "../Carousel/carousel";
+import "../Carousel/carousel.css"
 
 const Hero = () => {
   const t = useTranslations("Hero");
@@ -10,34 +12,20 @@ const Hero = () => {
     <>
       <section
         id="home"
-        className="relative z-10 overflow-hidden bg-white pb-16 pt-[120px] dark:bg-gray-dark md:pb-[120px] md:pt-[150px] xl:pb-[160px] xl:pt-[180px] 2xl:pb-[200px] 2xl:pt-[210px]"
-      >
-        <div className="container">
+        className="relative z-10 overflow-hidden bg-gray-50 pt-[120px] 
+       md:pt-[0px]">
+        {/* <div className="container">
           <div className="-mx-4 flex flex-wrap">
             <div className="w-full px-4">
               <div className="mx-auto max-w-[800px] text-center">
+              
                 <p className="mb-5 text-3xl font-bold leading-tight text-[#475765] dark:text-white sm:text-4xl sm:leading-tight md:text-5xl md:leading-tight">
-                  {/* <h1 className="mb-5 text-3xl font-bold leading-tight text-black dark:text-white sm:text-4xl sm:leading-tight md:text-5xl md:leading-tight">               */}
                   {t("title")}
-                  {/* </h1> */}
                 </p>
                 <p className="mb-12 text-base !leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg md:text-xl">
                   {t("desc")}
                 </p>
                 <div className="flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0">
-                  {/* <Link
-                    href="https://nextjstemplates.com/templates/saas-starter-startup"
-                    className="rounded-sm bg-primary px-8 py-4 text-base font-semibold text-white duration-300 ease-in-out hover:bg-primary/80"
-                  >
-                    🔥 Get Pro
-                  </Link> */}
-
-                  {/* <Script async src='https://d2mpatx37cqexb.cloudfront.net/delightchat-whatsapp-widget/embeds/embed.min.js'></Script>
-                      <Script>
-                      {` var wa_btnSetting = {"btnColor":"#16BE45","ctaText":"WhatsApp Us","cornerRadius":40,"marginBottom":20,"marginLeft":20,"marginRight":20,"btnPosition":"right","whatsAppNumber":"966572576718","welcomeMessage":"Please feel free to ask any questions from the team.","zIndex":999999,"btnColorScheme":"light"};
-                        window.onload = () => {_waEmbed(wa_btnSetting);};`}
-                      </Script> */}
-
                   <a
                     href="https://wa.me/00447723236236"
                     target="_blank"
@@ -63,8 +51,34 @@ const Hero = () => {
               </div>
             </div>
           </div>
-        </div>
-        <div className="absolute right-0 top-0 z-[-1] opacity-30 lg:opacity-100">
+        </div> */}
+
+        <Carousel/>
+        <div className="flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0">
+                  <a
+                    href="https://wa.me/00447723236236"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      padding: "10px 20px",
+                      color: "white",
+                      // backgroundColor: "#1C9E55",
+                      backgroundColor: "#065F46",
+                      opacity: 0.8,
+                      borderRadius: "5px",
+                      textDecoration: "none",
+                      fontSize: "18px",
+                    }}
+                  >
+                    <FaWhatsapp style={{ marginRight: "5px", marginLeft: "5px" }} />
+                    {a("whatsapp")}
+                  </a>
+                </div>
+        {/* svgs  */}
+        <div className="absolute right-0 top-0 z-[-1] opacity-60 md:opacity-100 ">
           <svg
             width="450"
             height="556"
@@ -202,7 +216,7 @@ const Hero = () => {
             </defs>
           </svg>
         </div>
-        <div className="absolute bottom-0 left-0 z-[-1] opacity-30 lg:opacity-100">
+        <div className="absolute bottom-0 left-0 z-[-1] opacity-60 md:opacity-100 ">
           <svg
             width="364"
             height="201"
