@@ -72,7 +72,7 @@ const Header = () => {
                   height={60} // Adjust size as needed
                   className="hidden w-full dark:block"
                 />
-                <span className="ml-3 text-base sm:text-2xl font-medium whitespace-nowrap text-black dark:text-white">
+                <span className="ml-3 text-base sm:text-2xl font-medium whitespace-nowrap text-black dark:text-black">
                   ExtraNonce Ltd
                 </span>
               </Link>

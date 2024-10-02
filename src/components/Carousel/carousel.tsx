@@ -85,7 +85,7 @@ const Carousel = () => {
               <div className="flex   md:w-1/2">
                 <div className="w-full mb-20 md:mb-0 carousel-text-container
               md:mr-20 lg:mr-32 px-10 md:px-0 flex justify-center items-center text-center text-black">
-                  <p className="text-xl font-bold  text-[#475765] leading-relexed md:text-3xl">
+                  <p className="text-xl font-bold  text-[#475765] lg:text-2xl">
 
                     {t("slide1_text")}
                   </p>
@@ -112,7 +112,7 @@ const Carousel = () => {
               <div className="flex md:w-1/2">
                 <div className="w-full mb-20 md:mb-0 carousel-text-container
               md:mr-20 lg:mr-28 px-10 md:px-0  flex justify-center items-center text-center text-black">
-                  <p className="text-xl font-bold  text-[#475765] leading-relexed md:text-3xl ">
+                  <p className="text-xl font-bold  text-[#475765] lg:text-2xl ">
                     {t("slide2_text")}</p>
                 </div>
                 {/* <div className="w-1/6">Margin effect</div> */}
@@ -137,7 +137,7 @@ const Carousel = () => {
               <div className="flex  md:w-1/2">
                 <div className="w-full mb-20 md:mb-0 carousel-text-container
               md:mr-20 lg:mr-32 px-10 md:px-0 flex justify-center items-center text-center text-black">
-                  <p className="text-xl font-bold  text-[#475765] leading-relexed md:text-3xl ">
+                  <p className="text-xl font-bold  text-[#475765] lg:text-2xl ">
                     {t("slide3_text")}</p>
                 </div>
                 {/* <div className="w-1/6">Margin effect</div> */}
