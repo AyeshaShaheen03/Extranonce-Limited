@@ -68,11 +68,11 @@ const Header = () => {
                 <Image
                   src="/images/logo/xn-logo.png"
                   alt="logo"
-                  width={60} // Adjust size as needed
-                  height={60} // Adjust size as needed
-                  className="hidden w-full dark:block"
+                  width={50} // Adjust size as needed
+                  height={50} // Adjust size as needed
+                  className="hidden dark:block"
                 />
-                <span className="ml-3 text-base sm:text-2xl font-medium whitespace-nowrap text-black dark:text-black">
+                <span className="ml-3 mr-3 text-base sm:text-2xl font-medium whitespace-nowrap text-black dark:text-white">
                   ExtraNonce Ltd
                 </span>
               </Link>
@@ -82,7 +82,7 @@ const Header = () => {
                 <LocaleSelection />
               </div>
               
-                {/* <div><ThemeToggler /></div> */}
+                <div><ThemeToggler /></div>
             </div>
           </div>
         </div>

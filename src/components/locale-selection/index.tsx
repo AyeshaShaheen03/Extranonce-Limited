@@ -58,13 +58,13 @@ export default function LocaleSelection() {
           <Label className="sr-only ">Change Language</Label>
           <div className="relative mt-0">
             <div className="inline-flex rounded-md shadow-md">
-              <div className="inline-flex items-center gap-x-1.5 rounded-l-md px-3 py-2 text-black shadow-sm">
+              <div className="inline-flex items-center gap-x-1.5 rounded-l-md px-3 py-2 text-black dark:text-white shadow-sm">
                 <p className="text-sm font-semibold">{selected.title}</p>
               </div>
               <ListboxButton className="inline-flex items-center rounded-l-md rounded-r-md p-2 hover:bg-green-700 focus:outline-none ">
                 <span className="sr-only">Change Language</span>
                 <ChevronDownIcon
-                  className="h-5 w-5 text-black"
+                  className="h-5 w-5 text-black dark:text-white "
                   aria-hidden="true"
                 />
               </ListboxButton>

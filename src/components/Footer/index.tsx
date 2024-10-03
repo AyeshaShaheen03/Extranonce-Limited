@@ -22,11 +22,11 @@ const Footer = () => {
                   <Image
                     src="/images/logo/xn-logo.png"
                     alt="logo"
-                    className="hidden w-full dark:block"
-                    width={60}
-                    height={60}
+                    className="hidden dark:block"
+                    width={50}
+                    height={50}
                   />
-                  <span className="ml-3 text-base sm:text-2xl font-medium whitespace-nowrap text-black dark:text-black">
+                  <span className="ml-3 text-base sm:text-2xl font-medium whitespace-nowrap text-black dark:text-white">
                     ExtraNonce Ltd
                   </span>
                 {/* </Link> */}

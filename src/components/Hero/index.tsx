@@ -12,11 +12,11 @@ const Hero = () => {
     <>
       <section
         id="home"
-        className="relative z-10 overflow-hidden bg-gray-50 pt-[120px] 
+        className="relative z-10 overflow-hidden bg-gray-50  dark:bg-gray-dark pt-[120px] 
        md:pt-[0px]">
 
         <Carousel/>
-        <div className="flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0">
+        <div className="flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0 mb-11">
                   <a
                     href="https://wa.me/00447723236236"
                     target="_blank"
